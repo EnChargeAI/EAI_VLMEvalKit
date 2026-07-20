@@ -116,7 +116,19 @@ def do_setup():
             'Intended Audience :: Developers',
             'Intended Audience :: Education',
             'Intended Audience :: Science/Research',
-        ])
+        ],
+        include_package_data=True,
+        package_data={
+            'vlmeval': [
+                '**/*.yaml',
+                '**/*.yml',
+                '**/*.json',
+                '**/*.txt',
+                '**/*.css',
+                '**/*.js',
+            ],
+        },
+    )
 
 
 if __name__ == '__main__':
